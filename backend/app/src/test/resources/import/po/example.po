@@ -46,3 +46,9 @@ msgstr "aaa"
 # and other
 msgid "no_newline_between2_with_hashed"
 msgstr "aaa"
+
+msgid "Multiline message with \\n"
+msgstr "This\nis\na\nmultiline\nstring"
+
+msgid "Multiline message with \\n\\r"
+msgstr "This\r\nis\r\na\r\nmultiline\r\nstring"
